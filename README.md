@@ -38,10 +38,4 @@ A feature-rich Discord bot built with Python and discord.py that includes welcom
 - Discord Bot Token
 - Discord.py library
 
-### Installation
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/yourusername/your-bot-name.git
-   cd your-bot-name# Discord Bot with Interactive Features
 
